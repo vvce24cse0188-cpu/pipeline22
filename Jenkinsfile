@@ -19,7 +19,7 @@ pipeline {
         stage('Code Stability Check') {
             steps {
                 echo 'Verifying pipeline execution...'
-                bat 'echo "Python script executed successfully!"'
+                sh 'echo "Python script executed successfully!"'
             }
         }
     }
